@@ -1,0 +1,11 @@
+run,n,correct,accuracy,95% CI,unparsed,typical school mistakes
+mamay_vote3,457,456,99.8%,98.8% - 100.0%,0,0
+mamay_tool_knn,457,456,99.8%,98.8% - 100.0%,0,0
+mamay_tool_sft_knn,457,456,99.8%,98.8% - 100.0%,0,0
+gemma_tool_knn,457,455,99.6%,98.4% - 99.9%,0,0
+mamay_tool_sft,457,452,98.9%,97.5% - 99.5%,0,1
+gemma_tool_fewshot,457,452,98.9%,97.5% - 99.5%,0,2
+mamay_tool_sft_fewshot,457,451,98.7%,97.2% - 99.4%,0,0
+mamay_tool_fewshot,457,449,98.2%,96.6% - 99.1%,0,0
+mamay_tool,457,391,85.6%,82.0% - 88.5%,1,20
+gemma_tool,457,349,76.4%,72.3% - 80.0%,63,13

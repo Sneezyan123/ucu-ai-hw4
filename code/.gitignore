@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+outputs/
+logs/
+*.csv
+!results/summary.csv
+!results/per_skill.csv
+!results/paired_skills.csv
+results/*.json*
+results/val/
+results/test/
